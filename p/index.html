@@ -64,6 +64,7 @@
       var a = el("a", null, t("📍 פתח במפות", "📍 Open in Maps"));
       a.href = "https://www.google.com/maps/search/?api=1&query=" + lat.toFixed(5) + "," + lon.toFixed(5);
       a.rel = "noopener noreferrer";
+      if (!firstMap) firstMap = a.href;
       card.appendChild(a);
       list.appendChild(card);
     });
@@ -74,7 +75,20 @@
       open.style.display = "none";
       hint.textContent = t("הקישור לא שלם. בקש מהשולח לשתף שוב.", "The link is incomplete. Ask the sender to share again.");
     }
+    // 15.55 (Yaron 06/12): one place and no Hookpoint (with the app the link never reaches this page): straight to
+    // Google Maps after a moment, with a way to stay here.
+    if (count === 1 && firstMap) {
+      var stay = false;
+      var note = el("p", "hint", t("פותח בגוגל מפות… ", "Opening Google Maps… "));
+      var keep = el("a", null, t("להישאר כאן", "Stay here"));
+      keep.href = "#"; keep.style.color = "#7cc4ff";
+      keep.onclick = function (ev) { ev.preventDefault(); stay = true; note.textContent = ""; };
+      note.appendChild(keep);
+      list.insertBefore(note, list.firstChild);
+      setTimeout(function () { if (!stay) location.replace(firstMap); }, 1500);
+    }
   }
+  var firstMap = null;
   // Text only (names and notes come from the link, never as HTML)
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
 })();
