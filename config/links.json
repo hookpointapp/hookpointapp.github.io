@@ -3,6 +3,7 @@
   "about": "Links the Hookpoint app reads at start (once a day). videoGuides: app language code -> YouTube playlist id. A language without an entry opens the channel.",
   "channel": "https://www.youtube.com/@HookpointApp",
   "videoGuides": {
-    "he": "PLbPfxmdYAsq8"
+    "he": "PLbPfxmdYAsq8",
+    "en": "PLM3wWcGHBUfc"
   }
 }
