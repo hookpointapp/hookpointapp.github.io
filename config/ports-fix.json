@@ -1,8 +1,9 @@
-{"updated":"2026-12-23","fixes":[
-{"lat":32.1797,"lon":34.8771,"r":60,"of":["fish_shop"],"hide":true},
-{"lat":32.4736,"lon":35.0933,"r":60,"of":["fish_shop"],"hide":true},
+{"updated":"2026-12-24",
+"open":[["US","PR"],["GB","IM"],["GG","JE"],["AX","AT","BE","BG","CH","CZ","DE","DK","EE","ES","FI","FR","GR","HR","HU","IS","IT","LI","LT","LU","LV","MC","MT","NL","NO","PL","PT","RO","SE","SI","SK"]],
+"apart":[["PS","*"],["IL","LB"],["IL","SY"],["IL","IR"],["IL","YE"],["RU","UA"],["KP","*"],["XC","*"],["XA","*"],["XN","CY"]],
+"fixes":[
 {"lat":29.5511,"lon":34.9624,"r":600,"he":"מרינה אילת","en":"Eilat Marina","phone":"08-6376761","vhf":"11","web":"https://eec.co.il","has":["fuel"],"checked":"2026-12-23"},
-{"lat":29.5155,"lon":34.9263,"r":400,"en":"Almog Beach Marina"},
+{"lat":29.5155,"lon":34.9263,"r":400,"en":"Almog Beach Marina","country":"IL"},
 {"lat":31.6826,"lon":34.5556,"r":700,"phone":"08-6707100","web":"https://www.chakal.co.il/marina/","has":["hoist","yard","ramp"],"checked":"2026-12-23"},
 {"lat":31.8233,"lon":34.6451,"r":1500,"kind":"harbour","name":"נמל אשדוד","en":"Port of Ashdod","has":["commercial"]},
 {"lat":32.0529,"lon":34.7491,"r":500,"en":"Jaffa Port","phone":"03-6832255","web":"https://www.namalyafo.co.il","checked":"2026-12-23"},
